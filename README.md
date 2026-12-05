@@ -1,4 +1,4 @@
-# ¡Hola! Soy Shadith 👩‍💻
+# ¡Hola! Soy Sharith 👩‍💻
 
 ### Backend Developer | Software Development Student
 
